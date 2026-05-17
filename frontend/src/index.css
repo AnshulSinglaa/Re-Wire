@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .glass-card       { @apply bg-white/60 backdrop-blur-sm border border-white/80 shadow-glass rounded-2xl; }
+  .glass-card-dew   { @apply bg-dew/80 backdrop-blur-sm border border-leaf/60 shadow-card rounded-2xl; }
+  .btn-primary      { @apply bg-forest-600 hover:bg-forest-700 text-white font-medium px-6 py-3 rounded-xl shadow-btn transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0; }
+  .btn-secondary    { @apply bg-white/80 hover:bg-white text-forest-600 font-medium px-6 py-3 rounded-xl border border-leaf shadow-card transition-all duration-200 hover:-translate-y-0.5; }
+  .btn-ghost        { @apply text-forest-600 hover:bg-forest-50 font-medium px-4 py-2 rounded-xl transition-all duration-200; }
+  .input-field      { @apply w-full bg-white/70 border border-leaf focus:border-forest-500 focus:ring-2 focus:ring-forest-200 rounded-xl px-4 py-3 text-forest-900 placeholder-sage-400 outline-none transition-all duration-200; }
+  .badge-green      { @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium bg-moss-100 text-moss-700 border border-moss-200; }
+  .badge-bark       { @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium bg-bark-100 text-bark-600 border border-bark-200; }
+  .section-title    { @apply font-display text-3xl font-semibold text-forest-900 leading-tight; }
+  .organic-blob     { border-radius: 60% 40% 70% 30% / 40% 60% 30% 70%; }
+}
+
+@layer utilities {
+  .text-gradient-forest { background: linear-gradient(135deg,#2D5A27,#5AAF4D); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+  .scrollbar-thin { scrollbar-width: thin; scrollbar-color: #C3DEC1 #EDF4EC; }
+}
+
+.skeleton { background: linear-gradient(90deg,#EDF4EC 25%,#C3DEC1 50%,#EDF4EC 75%); background-size:200% 100%; animation:shimmer 1.6s linear infinite; border-radius:8px; }
+
+input[type='range'] { -webkit-appearance:none; height:6px; background:#C3DEC1; border-radius:3px; outline:none; }
+input[type='range']::-webkit-slider-thumb { -webkit-appearance:none; width:18px; height:18px; background:#2D5A27; border-radius:50%; cursor:pointer; box-shadow:0 2px 6px rgba(45,90,39,0.3); transition:transform 0.15s; }
+input[type='range']::-webkit-slider-thumb:hover { transform:scale(1.15); }
